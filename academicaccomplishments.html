@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Academic Accomplishments | Angel's Academic Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+   
+<style>
+    /* ACADEMIC ACCOMPLISHMENTS */
+
+    .academic-container {
+        width: 90%;
+        max-width: 1100px;
+        margin: 40px auto;
+    }
+
+    .academic-intro {
+        line-height: 1.7;
+        margin-bottom: 30px;
+        color: #000000;
+    }
+
+    .subject-title {
+        color: #000000;
+        margin-bottom: 25px;
+    }
+
+    .section-heading {
+        color: #000000;
+        margin-bottom: 15px;
+    }
+
+    /* ACTIVITY CARDS */
+
+    .activity-list {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .activity-card {
+        background: #FFFFFF;
+        border: 1px solid #D8C8B8;
+        border-radius: 12px;
+        padding: 22px;
+        box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+    }
+
+    .activity-name {
+        font-size: 17px;
+        font-weight: bold;
+        color: #000000;
+        margin-bottom: 10px;
+    }
+
+    .activity-description {
+        color: #000000;
+        line-height: 1.7;
+        margin-bottom: 18px;
+    }
+
+    /* DOCUMENT STATUS */
+
+    .document-status {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        font-size: 13px;
+        font-weight: 600;
+        margin-bottom: 12px;
+    }
+
+    .attached-status {
+        color: #16834A;
+    }
+
+    .empty-status {
+        color: #000000;
+    }
+/* DOCUMENT INFORMATION */
+
+    .document-card {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        background: #F5F1EB;
+        border: 1px solid #D8C8B8;
+        padding: 15px;
+        border-radius: 9px;
+        margin-bottom: 15px;
+    }
+
+    .document-info {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        min-width: 0;
+    }
+
+    .document-icon {
+        font-size: 30px;
+    }
+
+    .document-filename {
+        font-weight: bold;
+        color: #000000;
+        overflow-wrap: anywhere;
+    }
+
+    .document-label {
+        font-size: 12px;
+        color: #000000;
+        margin-top: 4px;
+    }
+
+    /* BUTTONS */
+
+    .document-button {
+        display: inline-block;
+        border: none;
+        padding: 10px 17px;
+        border-radius: 7px;
+        background: #8B6F55;
+        color: #FFFFFF;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .document-button:hover {
+        background: #6F5038;
+    }
+
+    .view-button {
+        background: #8B6F55;
+    }
+
+    .change-button {
+        background: #6F5038;
+    }
+
+    .change-button:hover {
+        background: #8B6F55;
+    }
+
+    .file-input {
+        display: none;
+    }
+
+    /* EXERCISES */
+
+    .exercise-section {
+        margin-top: 40px;
+    }
+
+    .exercise-section summary {
+        background: #D8C8B8;
+        color: #000000;
+        padding: 17px;
+        border-radius: 9px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    .exercise-content {
+        background: #FFFFFF;
+        border: 1px solid #D8C8B8;
+        padding: 20px;
+        margin-top: 10px;
+        border-radius: 9px;
+        color: #000000;
+        line-height: 1.7;
+    }
+
+    /* FOOTER */
+    .academic-footer {
+        background: #6F5038;
+        color: #FFFFFF;
+        text-align: center;
+        padding: 22px;
+        margin-top: 50px;
+    }
+
+    .academic-footer p {
+        margin: 5px 0;
+    }
+
+    /* MOBILE RESPONSIVE */
+
+    @media (max-width: 650px) {
+        .academic-container {
+            width: 94%;
+        }
+
+        .activity-card {
+            padding: 17px;
+        }
+
+        .document-card {
+            align-items: flex-start;
+        }
+    }
+</style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <div class="logo">
+            <h2>My Portfolio</h2>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="academicaccomplishments.html">
+                Academic Accomplishments
+            </a>
+            <a href="projects.html">Projects</a>
+            <a href="skills.html">Skills</a>
+            <a href="reflection.html">Reflection</a>
+        </nav>
+    </header>
+
+
+    <!-- PAGE BANNER -->
+
+    <section class="page-banner">
+        <h1>Academic Accomplishments</h1>
+        <p>My Activities, Assignments, and Learning Experiences</p>
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="academic-container">
+
+        <div class="academic-intro">
+            <p>
+                This section showcases my academic activities,
+                assignments, and exercises throughout my learning
+                journey as a BSIS student. It contains my completed
+                outputs and learning experiences in my subjects.
+            </p>
+        </div>
+
+<!-- SUBJECT TITLE -->
+
+        <h2 class="subject-title">
+            ISC101 – Introduction to Computing
+        </h2>
+
+
+        <h3 class="section-heading">
+            Activities / Assignments
+        </h3>
+
+
+        <!-- ACTIVITY LIST -->
+
+        <div class="activity-list">
+
+
+            <!-- ACTIVITY 1 -->
+
+            <div class="activity-card" data-activity-id="activity-1">
+
+                <div class="activity-name">
+                    01. PRE-ACTIVITY: History &amp; Evolution of Computing
+                </div>
+
+                <p class="activity-description">
+                    This pre-activity contains questions about the
+                    history and evolution of computers and their
+                    development over time.
+                </p>
+
+                <div class="document-area">
+
+                    <div class="document-status empty-status">
+                        No document attached
+                    </div>
+
+                    <input
+                        type="file"
+                        class="file-input"
+                        id="file-activity-1"
+                        accept=".pdf,.doc,.docx,.ppt,.pptx"
+                    >
+
+                    <button
+                        type="button"
+                        class="document-button add-file-button"
+                        data-file-input="file-activity-1"
+                    >
+                        + Add File
+                    </button>
+
+                </div>
+            </div>
+
+
+        
+            
+
+
+            <!-- ACTIVITY 4 -->
+
+            <div class="activity-card" data-activity-id="activity-4">
+
+                <div class="activity-name">
+                    02. SHORT ACTIVITY: IT or Information Systems?
+                </div>
+
+                <p class="activity-description">
+                    This activity explores the meaning and differences
+                    between Information Technology and Information Systems.
+                </p>
+
+                <div class="document-area">
+
+                    <div class="document-status empty-status">
+                        No document attached
+                    </div>
+
+                    <input
+                        type="file"
+                        class="file-input"
+                        id="file-activity-4"
+                        accept=".pdf,.doc,.docx,.ppt,.pptx"
+                    >
+
+                    <button
+                        type="button"
+                        class="document-button add-file-button"
+                        data-file-input="file-activity-4"
+                    >
+                        + Add File
+                    </button>
+
+                </div>
+            </div>
+
+ <!-- ACTIVITY 5 -->
+
+            <div class="activity-card" data-activity-id="activity-5">
+
+                <div class="activity-name">
+                    03. INDIVIDUAL ACTIVITY – Input Devices
+                </div>
+
+                <p class="activity-description">
+                    This individual activity focuses on input devices
+                    and how they are used to enter data into a computer.
+                </p>
+
+                <div class="document-area">
+
+                    <div class="document-status empty-status">
+                        No document attached
+                    </div>
+
+                    <input
+                        type="file"
+                        class="file-input"
+                        id="file-activity-5"
+                        accept=".pdf,.doc,.docx,.ppt,.pptx"
+                    >
+
+                    <button
+                        type="button"
+                        class="document-button add-file-button"
+                        data-file-input="file-activity-5"
+                    >
+                        + Add File
+                    </button>
+
+                </div>
+            </div>
+
+
+            <!-- ACTIVITY 6 -->
+
+            <div class="activity-card" data-activity-id="activity-6">
+
+                <div class="activity-name">
+                    04. PRE-TEST ACTIVITY – Introduction to Processing Devices
+                </div>
+
+                <p class="activity-description">
+                    This pre-test activity introduces processing devices
+                    and their role in performing computer operations.
+                </p>
+
+                <div class="document-area">
+
+                    <div class="document-status empty-status">
+                        No document attached
+                    </div>
+
+                    <input
+                        type="file"
+                        class="file-input"
+                        id="file-activity-6"
+                        accept=".pdf,.doc,.docx,.ppt,.pptx"
+                    >
+
+                    <button
+                        type="button"
+                        class="document-button add-file-button"
+                        data-file-input="file-activity-6"
+                    >
+                        + Add File
+                    </button>
+
+                </div>
+            </div>
+            
+              <!-- ACTIVITY 7 -->
+
+            <div class="activity-card" data-activity-id="activity-7">
+
+                <div class="activity-name">
+                    05. ACTIVITY: Build the Computer Process
+                </div>
+
+                <p class="activity-description">
+                    This activity helps explain how a computer
+                    processes data through its basic operations.
+                </p>
+
+                <div class="document-area">
+
+                    <div class="document-status empty-status">
+                        No document attached
+                    </div>
+
+                    <input
+                        type="file"
+                        class="file-input"
+                        id="file-activity-7"
+                        accept=".pdf,.doc,.docx,.ppt,.pptx"
+                    >
+
+                    <button
+                        type="button"
+                        class="document-button add-file-button"
+                        data-file-input="file-activity-7"
+                    >
+                        + Add File
+                    </button>
+
+                </div>
+            </div>
+
+
+            <!-- ACTIVITY 8 -->
+
+            <div class="activity-card" data-activity-id="activity-8">
+
+                <div class="activity-name">
+                    06. INDIVIDUAL ACTIVITY: Gender Diversity in the Field of Computing
+                </div>
+
+                <p class="activity-description">
+                    This individual activity highlights gender diversity
+                    and the importance of equal opportunities in computing.
+                </p>
+
+                <div class="document-area">
+
+                    <div class="document-status empty-status">
+                        No document attached
+                    </div>
+
+                    <input
+                        type="file"
+                        class="file-input"
+                        id="file-activity-8"
+                        accept=".pdf,.doc,.docx,.ppt,.pptx"
+                    >
+
+                    <button
+                        type="button"
+                        class="document-button add-file-button"
+                        data-file-input="file-activity-8"
+                    >
+                        + Add File
+                    </button>
+
+                </div>
+            </div>
+!-- ACTIVITY 9 -->
+
+            <div class="activity-card" data-activity-id="activity-9">
+
+                <div class="activity-name">
+                    07. CHALLENGE ACTIVITY: Application Software Problem Solver
+                </div>
+
+                <p class="activity-description">
+                    This challenge activity focuses on identifying
+                    problems and understanding how application software
+                    can help solve them.
+                </p>
+
+                <div class="document-area">
+
+                    <div class="document-status empty-status">
+                        No document attached
+                    </div>
+
+                    <input
+                        type="file"
+                        class="file-input"
+                        id="file-activity-9"
+                        accept=".pdf,.doc,.docx,.ppt,.pptx"
+                    >
+
+                    <button
+                        type="button"
+                        class="document-button add-file-button"
+                        data-file-input="file-activity-9"
+                    >
+                        + Add File
+                    </button>
+
+                </div>
+            </div>
+
+
+            <!-- ACTIVITY 10 -->
+
+            <div class="activity-card" data-activity-id="activity-10">
+
+                <div class="activity-name">
+                    8. DATA TO INFORMATION: Analyze, Visualize, and Decide!
+                </div>
+
+                <p class="activity-description">
+                    This activity explores how data can be analyzed,
+                    organized, and presented as useful information
+                    for making decisions.
+                </p>
+
+                <div class="document-area">
+
+                    <div class="document-status empty-status">
+                        No document attached
+                    </div>
+
+                    <input
+                        type="file"
+                        class="file-input"
+                        id="file-activity-10"
+                        accept=".pdf,.doc,.docx,.ppt,.pptx"
+                    >
+
+                    <button
+                        type="button"
+                        class="document-button add-file-button"
+                        data-file-input="file-activity-10"
+                    >
+                        + Add File
+                    </button>
+
+                </div>
+            </div>
+
+
+        </div>
+
+  <!-- EXERCISES -->
+
+        <div class="exercise-section">
+
+            <details>
+
+                <summary>
+                    Exercises – Click to View
+                </summary>
+
+                <div class="exercise-content">
+
+                    <p>
+                        This section contains my exercises and
+                        additional learning activities in
+                        Introduction to Computing.
+                    </p>
+
+                    <p>
+                        More exercises can be added here as I
+                        complete them throughout the semester.
+                    </p>
+
+                </div>
+
+            </details>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="academic-footer">
+
+        <p>
+            © 2026 Angel C. Salvarita | BSIS-1A
+        </p>
+
+        <p>
+            State University of Northern Negros
+        </p>
+
+    </footer>
+
+
+    <!-- DOCUMENT UPLOAD AND STORAGE -->
+
+    <script>
+
+        const DB_NAME = "AngelAcademicDocuments";
+        const DB_VERSION = 1;
+        const STORE_NAME = "documents";
+
+        let database = null;
+
+
+        // OPEN DATABASE
+
+        const request = indexedDB.open(DB_NAME, DB_VERSION);
+
+
+        request.onupgradeneeded = function(event) {
+
+            const db = event.target.result;
+
+            if (!db.objectStoreNames.contains(STORE_NAME)) {
+
+                db.createObjectStore(STORE_NAME, {
+                    keyPath: "activityId"
+                });
+
+            }
+
+        };
+
+
+        request.onsuccess = function(event) {
+
+            database = event.target.result;
+
+            loadAllDocuments();
+
+        };
+
+
+        request.onerror = function() {
+
+            alert("Unable to open document storage.");
+
+        };
+
+// ADD FILE BUTTONS
+
+        document.querySelectorAll(".add-file-button")
+            .forEach(function(button) {
+
+                button.addEventListener("click", function() {
+
+                    const inputId = this.dataset.fileInput;
+
+                    const fileInput = document.getElementById(inputId);
+
+                    if (fileInput) {
+                        fileInput.click();
+                    }
+
+                });
+
+            });
+
+
+        // FILE SELECTION
+
+        document.querySelectorAll(".file-input")
+            .forEach(function(input) {
+
+                input.addEventListener("change", function() {
+
+                    const file = this.files[0];
+
+                    if (!file) {
+                        return;
+                    }
+
+                    const allowedExtensions = [
+                        "pdf",
+                        "doc",
+                        "docx",
+                        "ppt",
+                        "pptx"
+                    ];
+
+                    const extension = file.name
+                        .split(".")
+                        .pop()
+                        .toLowerCase();
+
+                    if (!allowedExtensions.includes(extension)) {
+
+                        alert(
+                            "Please select a PDF, Word, or PowerPoint file."
+                        );
+
+                        this.value = "";
+                        return;
+
+                    }
+
+
+                    // MAXIMUM FILE SIZE: 15 MB
+
+                    const maxSize = 15 * 1024 * 1024;
+
+                    if (file.size > maxSize) {
+
+                        alert("Maximum file size is 15 MB.");
+
+                        this.value = "";
+                        return;
+
+                    }
+
+
+                    const card = this.closest(".activity-card");
+
+                    const activityId = card.dataset.activityId;
+
+                    saveDocument(activityId, file);
+
+                });
+
+            });
+            
+            
+            // SAVE DOCUMENT
+
+        function saveDocument(activityId, file) {
+
+            if (!database) {
+
+                alert("Storage is not ready. Please try again.");
+
+                return;
+
+            }
+
+            const transaction = database.transaction(
+                [STORE_NAME],
+                "readwrite"
+            );
+
+            const store = transaction.objectStore(STORE_NAME);
+
+            const documentData = {
+                activityId: activityId,
+                fileName: file.name,
+                file: file
+            };
+
+            const saveRequest = store.put(documentData);
+
+
+            saveRequest.onsuccess = function() {
+
+                displayDocument(activityId, documentData);
+
+            };
+
+
+            saveRequest.onerror = function() {
+
+                alert("Unable to save the document.");
+
+            };
+
+        }
+
+
+        // LOAD SAVED DOCUMENTS
+
+        function loadAllDocuments() {
+
+            if (!database) {
+                return;
+            }
+
+            const transaction = database.transaction(
+                [STORE_NAME],
+                "readonly"
+            );
+
+            const store = transaction.objectStore(STORE_NAME);
+
+            const loadRequest = store.getAll();
+
+
+            loadRequest.onsuccess = function() {
+
+                loadRequest.result.forEach(function(item) {
+
+                    displayDocument(item.activityId, item);
+
+                });
+
+            };
+
+        }
+
+
+        // DISPLAY DOCUMENT
+
+        function displayDocument(activityId, documentData) {
+
+            const card = document.querySelector(
+                '[data-activity-id="' + activityId + '"]'
+            );
+
+            if (!card) {
+                return;
+            }
+
+            const area = card.querySelector(".document-area");
+
+            const input = card.querySelector(".file-input");
+
+
+            // REMOVE OLD TEMPORARY FILE URL
+
+            const oldURL = area.dataset.fileUrl;
+
+            if (oldURL) {
+                URL.revokeObjectURL(oldURL);
+            }
+
+
+            // CREATE NEW FILE URL
+
+            const fileURL = URL.createObjectURL(documentData.file);
+
+            area.dataset.fileUrl = fileURL;
+
+            area.innerHTML = "";
+
+
+            // DOCUMENT ATTACHED STATUS
+
+            const status = document.createElement("div");
+
+            status.className = "document-status attached-status";
+
+            status.textContent = "✓ Document attached";
+
+            area.appendChild(status);
+ // DOCUMENT CARD
+
+            const documentCard = document.createElement("div");
+
+            documentCard.className = "document-card";
+
+
+            // DOCUMENT INFORMATION
+
+            const info = document.createElement("div");
+
+            info.className = "document-info";
+
+
+            const icon = document.createElement("div");
+
+            icon.className = "document-icon";
+
+            icon.textContent = "📄";
+
+
+            const details = document.createElement("div");
+
+
+            const filename = document.createElement("div");
+
+            filename.className = "document-filename";
+
+            filename.textContent = documentData.fileName;
+
+
+            const label = document.createElement("div");
+
+            label.className = "document-label";
+
+            label.textContent = "Attached document";
+
+
+            details.appendChild(filename);
+
+            details.appendChild(label);
+
+            info.appendChild(icon);
+
+            info.appendChild(details);
+
+            documentCard.appendChild(info);
+
+
+            // VIEW DOCUMENT BUTTON
+
+            const viewButton = document.createElement("a");
+
+            viewButton.className = "document-button view-button";
+
+            viewButton.href = fileURL;
+
+            viewButton.target = "_blank";
+
+            viewButton.rel = "noopener";
+
+            viewButton.textContent = "View Document";
+
+            documentCard.appendChild(viewButton);
+
+            area.appendChild(documentCard);
+
+
+            // CHANGE FILE BUTTON
+
+            const changeButton = document.createElement("button");
+
+            changeButton.type = "button";
+
+            changeButton.className =
+                "document-button change-button";
+
+            changeButton.textContent = "Change File";
+
+            changeButton.addEventListener("click", function() {
+
+                input.click();
+
+            });
+
+            area.appendChild(changeButton);
+
+
+            // RESET FILE INPUT
+
+            input.value = "";
+
+        }
+
+    </script>
+
+</body>
+</html>

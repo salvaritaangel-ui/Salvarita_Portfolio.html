@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projects | Angel's Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* PROJECTS PAGE */
+
+        .content {
+            width: 90%;
+            max-width: 1100px;
+            margin: 40px auto;
+        }
+
+        .section-title {
+            color: #000000;
+            margin-bottom: 12px;
+        }
+
+        .section-description {
+            color: #000000;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        /* PROJECT CARDS */
+
+        .card-container {
+            display: flex;
+            flex-direction: column;
+            gap: 22px;
+        }
+
+        .card {
+            background: #FFFFFF;
+            border: 1px solid #D8C8B8;
+            border-radius: 12px;
+            padding: 23px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+        }
+
+        .project-image {
+            background: #F5F1EB;
+            border: 1px solid #D8C8B8;
+            border-radius: 20px;
+            margin-bottom: 18px;
+            overflow: hidden;
+        }
+
+        .project-image img {
+            width: 200%;
+            height: 150%;
+            display: block;
+            object-fit: contain;
+        }
+
+        .card h3 {
+            color: #000000;
+            margin-bottom: 12px;
+            font-size: 19px;
+        }
+
+        .card p {
+            color: #000000;
+            line-height: 1.7;
+            margin-bottom: 12px;
+        }
+
+        .project-details {
+            background: #F5F1EB;
+            border: 1px solid #D8C8B8;
+            border-radius: 8px;
+            padding: 15px;
+            margin-top: 15px;
+        }
+
+        .project-details p {
+            margin: 6px 0;
+            font-size: 14px;
+        }
+
+        .project-number {
+            color: #8B6F55;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #6F5038;
+            color: #FFFFFF;
+            text-align: center;
+            padding: 22px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media (max-width: 650px) {
+
+            .content {
+                width: 94%;
+            }
+
+            .card {
+                padding: 17px;
+            }
+
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo">
+            My Portfolio
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="academicaccomplishments.html">Academic Accomplishments</a>
+            <a href="projects.html" class="active">Projects</a>
+            <a href="skills.html">Skills</a>
+            <a href="reflection.html">Reflection</a>
+        </nav>
+
+    </header>
+
+
+    <!-- PAGE BANNER -->
+
+    <section class="page-banner">
+
+        <h1>My Projects</h1>
+
+        <p>
+            Showcasing my practical work and
+            experiences in computing.
+        </p>
+
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+
+        <section class="content">
+
+            <h2 class="section-title">
+                My Completed Projects
+            </h2>
+
+            <p class="section-description">
+                These projects represent my learning
+                experiences and application of computing
+                skills throughout my academic journey.
+            </p>
+
+
+            <div class="card-container">
+
+
+                <!-- PROJECT 01 -->
+
+                <div class="card">
+
+                    <div class="project-number">
+                        PROJECT 01 | PRELIM PROJECT
+                    </div>
+
+                    <!-- PROJECT SCREENSHOT -->
+
+                    <div class="project-image">
+
+                        <img
+                            src="c:\Users\ACER\Downloads\80bc40a2-5393-4a45-a65a-f9d063309bf2.jfif"
+                            alt="Computer Timeline/Milestones project submission screenshot"
+                        >
+
+                    </div>
+
+                    <h3>
+                        Computer Timeline/Milestones
+                    </h3>
+
+                    <p>
+                        This project presents the history and
+                        development of computers through a timeline
+                        of important milestones. It shows how
+                        computers have evolved over time and
+                        highlights significant events in computing
+                        history.
+                    </p>
+
+                    <div class="project-details">
+
+                        <p>
+                            <strong>Subject:</strong>
+                            ISC101 – Introduction to Computing
+                        </p>
+
+                        <p>
+                            <strong>Project Type:</strong>
+                            Prelim Project
+                        </p>
+
+                        <p>
+                            <strong>Submitted File:</strong>
+                            Salvarita_Angel_TimelineComputer.png
+                        </p>
+
+                      
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Angel C. Salvarita | BSIS-1A
+        </p>
+
+        <p>
+            ISC101 - Introduction to Computing
+        </p>
+
+        <p>
+            State University of Northern Negros
+        </p>
+
+    </footer>
+
+
+</body>
+</html>
